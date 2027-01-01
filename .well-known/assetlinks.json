@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nova.a12tester",
+      "sha256_cert_fingerprints": [
+        "0D:D3:D4:50:10:CC:3F:7E:BF:AD:0B:01:F9:02:13:6A:5A:74:6A:E7:BC:C4:67:A6:D7:EF:D1:8A:9E:27:7A:82"
+      ]
+    }
+  }
+]
